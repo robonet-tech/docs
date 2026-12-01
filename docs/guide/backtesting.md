@@ -4,13 +4,13 @@ Robonet backtests use the Jesse Framework with historical data from Hyperliquid.
 
 ## Running Backtests
 
-Request backtests conversationally:
+Ask your AI coding agent, with the Robonet MCP server connected:
 ```
 "Backtest Momentum Strategy on ETH-USDC from 2024-01-01 to 2024-06-30 using 4h timeframe"
 "Run a backtest on BTC-USDC for the last 6 months"
 ```
 
-Results display as equity curve charts and performance metrics. See [Chat Interface Guide](/guide/chat-interface) for details.
+Results come back as performance metrics and an equity curve. See [MCP Tools Reference](/guide/mcp-tools) for the full output.
 
 ## Parameters
 
@@ -150,7 +150,7 @@ Validation (2024): -8% return, 0.3 Sharpe, 42% win rate
 
 | Issue | Solution |
 |-------|----------|
-| **No data available** | Symbol/timeframe lacks sufficient history. Try shorter date range or check [Trading Venues](/guide/trading-venues). |
+| **No data available** | Symbol/timeframe lacks sufficient history. Try a shorter date range, or check the available symbols with [`get_all_symbols`](/guide/mcp-tools#get-all-symbols). |
 | **No trades generated** | Entry conditions too restrictive. Test longer periods or adjust thresholds. |
 | **Slow execution (>2 min)** | Long date ranges (>2 years) or high-frequency timeframes (1m). Use shorter ranges or lower frequency. |
 

@@ -331,7 +331,6 @@ There is no management fee or deposit/withdrawal fee at the vault level. Polymar
 ## Related Documentation
 
 - [Polymarket Strategies](/guide/polymarket-strategies) — Build strategies for prediction markets
-- [Trading Venues](/guide/trading-venues) — Overview of all supported venues
 - [Wallet Integration](/guide/wallet) — Wallet setup including Polygon network
 - [Strategy Deployment](/guide/strategy-deployment) — General deployment guide
 - [MCP Tools Reference](/guide/mcp-tools) — Tool parameters for Polymarket deployments
