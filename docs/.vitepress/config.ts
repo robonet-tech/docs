@@ -83,7 +83,6 @@ export default defineConfig({
         {
           text: 'Platform Features',
           items: [
-            { text: 'Trading Venues', link: '/guide/trading-venues' },
             { text: 'Wallet Integration', link: '/guide/wallet' },
             { text: 'Billing & Credits', link: '/guide/billing' },
           ],

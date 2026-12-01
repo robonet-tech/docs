@@ -150,7 +150,7 @@ Validation (2024): -8% return, 0.3 Sharpe, 42% win rate
 
 | Issue | Solution |
 |-------|----------|
-| **No data available** | Symbol/timeframe lacks sufficient history. Try shorter date range or check [Trading Venues](/guide/trading-venues). |
+| **No data available** | Symbol/timeframe lacks sufficient history. Try a shorter date range, or check the available symbols with [`get_all_symbols`](/guide/mcp-tools#get-all-symbols). |
 | **No trades generated** | Entry conditions too restrictive. Test longer periods or adjust thresholds. |
 | **Slow execution (>2 min)** | Long date ranges (>2 years) or high-frequency timeframes (1m). Use shorter ranges or lower frequency. |
 

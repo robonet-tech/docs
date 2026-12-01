@@ -2,6 +2,12 @@
   command = "bun run build"
   publish = "docs/.vitepress/dist"
 
+# The Trading Venues page was removed; send old links to the quant engine overview.
+[[redirects]]
+  from = "/guide/trading-venues"
+  to = "/guide/"
+  status = 301
+
 [[redirects]]
   from = "/*"
   to = "/404.html"

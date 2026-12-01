@@ -549,5 +549,4 @@ Stopped and failed vaults with remaining deposits continue to be tracked so depo
 - [Strategy Creation](/guide/strategies) — General strategy development guide
 - [Backtesting](/guide/backtesting) — Testing strategies on historical data
 - [Deployment](/guide/strategy-deployment) — Deployment architecture overview
-- [Trading Venues](/guide/trading-venues) — All supported trading platforms
 - [Billing & Credits](/guide/billing) — Tool pricing details
