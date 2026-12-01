@@ -46,7 +46,7 @@ In your workspace, press **New vault**. The editor has five steps. Your draft sa
 | Step | What you set |
 |---|---|
 | **1. Model** | Alpha or Omega. The model locks once the draft exists |
-| **2. Strategy and disclosures** | Name, symbol, description, venues, leverage cap, target maximum drawdown, minimum deposit, capacity, lock-up or notice period. Omega: who holds custody |
+| **2. Strategy and disclosures** | Name, symbol, description, leverage cap, target maximum drawdown, minimum deposit, capacity, lock-up or notice period. Omega: who holds custody |
 | **3. Fees** | Your fee legs (management, performance and, on Omega, volume) and the recipient. The platform's part is fixed. The editor shows the **total fee investors will pay** and a preview of what investors will see |
 | **4. Policies** | Verification to deposit, whitelist, per-wallet cap, deposit cap, lock-up, service window and region restrictions |
 | **5. Review and submit** | Every term, and your confirmation that the terms are accurate |
